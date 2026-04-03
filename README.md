@@ -54,7 +54,7 @@ I've put together three options depending on where you want to start.
 - ✅ Basic certificate generation (PDF)
 - ✅ Deployed on Yegara VPS
 
-**Timeline:** 10-14 weeks (about 3 months)
+**Timeline:** 4-6 weeks
 
 **What's NOT included:**
 - ❌ Level 2 and Level 3 courses (can be added later)
